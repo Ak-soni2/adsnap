@@ -15,26 +15,46 @@ A powerful Streamlit app for generating professional product ads using Bria AI's
 
 ## 🚀 Quick Start
 
-1. Clone the repository:
+### Prerequisites
+- Python 3.8 or higher
+- pip (Python package manager)
+
+### 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/adsnap-studio.git
-cd adsnap-studio
+git clone https://github.com/Ak-soni2/adsnap.git
+cd adsnap
 ```
 
-2. Install dependencies:
+### 2. Create a Virtual Environment
+
+#### On Windows:
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+#### On macOS/Linux:
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Create a `.env` file in the root directory:
+### 4. Create a `.env` file in the root directory:
 ```bash
 BRIA_API_KEY=your_api_key_here
 ```
 
-4. Run the app:
+### 5. Run the app:
 ```bash
 streamlit run app.py
 ```
+
+The app will open in your browser at `http://localhost:8501`
 
 ## 💡 Usage
 
